@@ -15,6 +15,7 @@
 ##### Analysis
 
 * Preprocessing
+    * Not all data comes in a nice format, we need to write code that takes in the raw data and prepares it for transformations. This is easily abstracted in the form of Pipelines and Transformers which allow us to write very modular, reusable pieces of code.
 * Pipelines and Featurizers
     * Multitude of Classifiers
     * GridSearch
